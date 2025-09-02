@@ -1,0 +1,27 @@
+.popup-container {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.popup-container, .overlay {
+    width: 100vw;
+    height: 100vh;
+    top: 0; left: 0;
+    right: 0; bottom: 0;
+    position: fixed;
+}
+
+.overlay {
+    background: rgba(77, 77, 77, 0.342);
+    backdrop-filter: blur(1.5px);
+}
+
+.popup-inner {
+    position: relative;
+    display: flex;
+    padding: 0;
+    align-items: center;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}

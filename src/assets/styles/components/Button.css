@@ -1,0 +1,21 @@
+button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1a237e;
+    color: #ffd54f;
+    padding: 10px 32px;
+    border: none;
+    width: fit-content;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Responsiveness */
+@media (min-width: 0) and (max-width: 480px) {
+    button {
+        font-size: .6rem;
+        padding: 4px 18px;
+    }
+}

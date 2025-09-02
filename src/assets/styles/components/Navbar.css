@@ -1,0 +1,11 @@
+.nav-bar-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hamburger-menu {
+    img {
+        width: 40px;
+    }
+}

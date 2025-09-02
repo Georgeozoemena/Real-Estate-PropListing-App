@@ -1,0 +1,13 @@
+// -------------------- Landing Page -----------------------
+export { default as House } from './images/modern-duplex.jpg'
+export { default as Menu } from './images/Hamburger Menu.svg'
+export { default as Expand } from './images/Expand Arrow.svg'
+export { default as Facebook } from './images/Facebook.svg'
+export { default as Naira } from './images/Naira.svg'
+export { default as Instagram } from './images/Instagram Circle.svg'
+export { default as WhatsApp } from './images/WhatsApp-1.svg'
+export { default as X } from './images/X.svg'
+export { default as YouTube } from './images/YouTube.svg'
+export { default as Tune } from './images/Tune.svg'
+export { default as Location } from './images/Location.svg'
+export { default as Inspection } from './images/Inspection.svg'

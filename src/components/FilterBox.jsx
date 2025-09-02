@@ -1,0 +1,32 @@
+import React from 'react'
+import Button from './Button'
+import { Expand, Location, Naira, Tune } from '../assets/Index'
+
+export default function FilterBox() {
+    return (
+        <div className="filter-container">
+            <div className="filter-content">
+                <div className="filter-location">
+                    <label htmlFor="">Location</label>
+                    <Button>
+                        <img src={Location} alt="" />
+                        All Locations
+                        <img src={Expand} alt="" />
+                    </Button>
+                </div>
+                <div className="price-range">
+                    <label htmlFor="">Price Range(N)</label>
+                    <Button>
+                        <img src={Naira} alt="" />
+                        Range
+                        <img src={Expand} alt="" />
+                    </Button>
+                </div>
+                <Button className="apply-filter-btn">
+                    Apply Filters
+                    <img src={Tune} alt="" />
+                </Button>
+            </div>
+        </div>
+    )
+}

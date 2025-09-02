@@ -1,0 +1,434 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+}
+
+.landing, .hero-section, .headline, .headline-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.headline-info {
+    gap: 24px;
+}
+
+.landing, .listings-container {
+    padding: 12px 20px 6px;
+}
+
+/* Navigation Bar */
+.nav-bar {
+    padding: 10px 20px;
+}
+
+/* Filter Box */
+.filter-container {
+    margin: 12px 0 24px;
+    width: 100%;
+
+    button {
+        width: fit-content;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    label {
+        font-size: 12px;
+        font-weight: 600;
+    }
+    
+    .filter-content {
+        display: flex;
+        align-items: end;
+        text-align: center;
+        gap: 12px;
+        justify-content: space-between;
+        
+        img {
+            width: 20px;
+        }
+        
+        .filter-location, .price-range {
+            display: flex;
+            gap: 8px;
+            flex-direction: column;
+
+            button {
+                display: flex;
+                gap: 10px;
+                color: #303030;
+                width: fit-content;
+                align-items: center;
+                background-color: #d8ffff;
+            }
+        }
+        
+        .apply-filter-btn {
+            height: fit-content;
+        }
+    }
+}
+
+/* Hero Section */
+span {
+    color: #5C2901;
+}
+
+img {
+    width: 420px;
+    border-radius: 12px;
+}
+
+.badge {
+    font-size: 75%;
+    font-weight: 700;
+    color: #5C2901;
+    padding: 8px 20px;
+    width: fit-content;
+    text-align: center;
+    white-space: nowrap;
+    border-radius: 50px;
+    vertical-align: baseline;
+    background-color: #ffd64f5e;
+}
+
+
+.headline, .hero-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.hero-section {
+    padding: 12px 0 48px;
+}
+
+.headline h1 {
+    font-size: 2.5rem;
+}
+
+.headline p {
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+
+/* FQAs Section */
+.faq-container {
+    display: grid;
+    padding: 0 0 40px;
+    gap: 24px;
+
+    .headline {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        h2 {
+            font-size: 2.3rem;
+        }
+
+    }
+    .faq-info {
+        .img-box {
+            width: 100%;
+            height: 210px;
+            margin-bottom: 12px;
+            border-radius: 12px;
+            background-color: #1a237e;
+        }
+    }
+
+    .accordion-list {
+        button {
+            width: 100%;
+            text-align: left;
+            font-weight: 700;
+            color: #121212;
+            border-radius: 0;
+            padding: 20px 16px;
+            background-color: #fff;
+            transition: 0.5s ease-in-out;
+            border-bottom: 1px solid #ececec;
+        }
+
+        .accordion-question {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            img {
+                width: 20px;
+            }
+        }
+        
+        .accordion-answer {
+            text-align: left;
+            padding: 12px 16px;
+            font-size: 14px;
+            background-color: #f0f0f0;
+        }
+    }
+}
+
+/* Footer Section */
+.footer {
+    width: 100%;
+    color: #fff;
+    padding: 10px 32px;
+    border-radius: 50px;
+    background-color: #1a237e;
+
+    .footer-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .footer-logo-section {
+            text-align: left;
+            line-height: 1.7;
+
+            .footer-logo {
+                h1 {
+                    font-size: 1.3rem;
+                }
+            }
+            .copyright {
+                p {
+                    font-size: 0.55rem;
+                }
+            }
+        }
+        
+        .footer-socials {
+            .socials {
+                display: flex;
+                gap: 8px;
+                justify-content: end;
+
+                img {
+                    width: 26px;
+                }
+            }
+            .credits {
+                p {
+                    font-size: 0.8rem;
+                }
+            }
+        }
+    }
+}
+
+
+/* Property Details Page */
+.property-details-container, .listings-container {
+    padding: 24px 30px;
+}
+
+.property-details-container {
+    margin-top: 18px;
+}
+
+/* Responsiveness */
+/* XS: 0 - 480px
+S: 481 - 768px
+M: 796px - 992px
+L: 993 - 1200px
+XL: 1201px - above
+ */
+@media (min-width: 0) and (max-width: 480px) {
+    .landing {
+        width: 100%;
+    }
+    
+    /* Hero Section */
+    img {
+        width: 100%;
+    }
+
+    .badge {
+        font-size: 45%;
+    }
+
+    
+    .headline, .hero-section {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        gap: 20px;
+    }
+
+    .hero-section {
+        padding: 12px 0 48px;
+    }
+
+    .headline h1 {
+        font-size: 1.7rem;
+    }
+
+    .headline p {
+        line-height: 1.5;
+        font-size: 0.7rem;
+    }
+
+    /* FQAs Section */
+    .faq-container {
+        width: 100%;
+        .headline {
+            h2 {
+                font-size: 1.7rem;
+            }
+
+            .img-box {
+                width: 100%;
+                height: 180px;
+            }
+        }
+
+        .accordion-list {
+            button {
+                font-size: 0.6rem;
+                padding: 18px 16px;
+            }
+
+            .accordion-question {
+                img {
+                    width: 12px;
+                }
+            }
+            
+            .accordion-answer {
+                padding: 10px 16px;
+                font-size: 10px;
+            }
+        }
+    }
+
+    /* Footer Section */
+    .footer {
+        padding: 10px 32px;
+
+        .footer-content {
+            .footer-logo-section {
+                .footer-logo {
+                    h1 {
+                        font-size: 1rem;
+                    }
+                }
+                .copyright {
+                    p {
+                        font-size: 0.35rem;
+                    }
+                }
+            }
+            
+            .footer-socials {
+                .socials {
+                    img {
+                        width: 16px;
+                    }
+                }
+                .credits {
+                    p {
+                        font-size: 0.4rem;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 1201px) {
+    .landing {
+        margin-top: 48px;
+        padding-left: 90px;
+        padding-right: 90px;
+
+        .hero-section {
+            .headline-info {
+                
+                .headline {
+                    h1 {
+                        font-size: 3.8rem;
+                    }
+                    p {
+                        width: 75%;
+                        font-size: 1.1rem;
+                    }
+                }
+            }
+            img {
+                width: 70%;
+            }
+        }    
+
+        /* FQAs Section */
+        .faq-container {
+            width: 90%;
+            margin-bottom: 48px;
+            
+            .faq-info {
+                display: flex;
+                align-items: center;
+                gap: 48px;
+
+                .img-box {
+                    width: 80%;
+                    height: 280px;
+                }
+            }
+            
+            .accordion-list {
+                width: 100%;
+                button {
+                    font-size: 0.8rem;
+                    padding: 22px 16px;
+                }
+
+                .accordion-answer {
+                    font-size: 14px;
+                    font-weight: 500;
+                }
+            }
+        }
+        /* Footer Section */
+        .footer {
+            /* width: 85%; */
+            padding: 10px 64px;
+
+            .footer-content {
+                .footer-logo-section {
+                    .footer-logo {
+                        h1 {
+                            font-size: 1.5rem;
+                        }
+                    }
+                    .copyright {
+                        p {
+                            font-size: 0.8rem;
+                        }
+                    }
+                }
+                
+                .footer-socials {
+                    .socials {
+                        img {
+                            width: 28px;
+                        }
+                    }
+                    .credits {
+                        p {
+                            font-size: 0.8rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
