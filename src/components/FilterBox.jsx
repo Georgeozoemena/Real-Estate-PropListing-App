@@ -10,7 +10,7 @@ export default function FilterBox() {
                     <label htmlFor="">Location</label>
                     <Button>
                         <img src={Location} alt="" />
-                        All Locations
+                        <p>All Locations</p>
                         <img src={Expand} alt="" />
                     </Button>
                 </div>
@@ -18,12 +18,12 @@ export default function FilterBox() {
                     <label htmlFor="">Price Range(N)</label>
                     <Button>
                         <img src={Naira} alt="" />
-                        Range
+                        <p>Range</p>
                         <img src={Expand} alt="" />
                     </Button>
                 </div>
                 <Button className="apply-filter-btn">
-                    Apply Filters
+                    <p>Apply Filters</p>
                     <img src={Tune} alt="" />
                 </Button>
             </div>
